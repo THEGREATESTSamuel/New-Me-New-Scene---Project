@@ -1,0 +1,7 @@
+------------------------------------------------------------------------------------------------------
+What I prompted:
+I am receiving an out of memory error. What should I alter to fix the code?
+------------------------------------------------------------------------------------------------------
+What Solution I recieved:
+The grow() method rescales the image in the loop every time. Change the String image to Image image and move the clear() and pause() methods inside the loop.
+------------------------------------------------------------------------------------------------------
